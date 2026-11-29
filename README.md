@@ -1,19 +1,48 @@
-### Hi there! 👋  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Hey, I'm Juan. Computer Science student at BINUS University in Indonesia. I build full-stack web apps and APIs." src="assets/banner-light.svg" width="100%">
+</picture>
 
-I'm Juan, a Computer Science student at **Binus University** in Indonesia.  
+<br>
+<br>
 
-I’m passionate about **Artificial Intelligence, Machine Learning, and Web Development**. I’ve built projects ranging from AI-powered chatbots to donation platforms and computer vision systems. I love working on impactful software that connects technology with real-world solutions.  
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+    <img alt="things i've built" src="assets/projects-light.svg" width="232" height="42">
+  </picture>
+</h2>
 
-Some of my notable projects include:  
-- **DiagnoAI** – a chatbot that predicts heart disease using ML models (Decision Tree, KNN, SVM).  
-- **Drowsiness Detection** – a YOLOv11s-based model for real-time monitoring.  
-- **Donation Platform** – connecting donors, volunteers, and events for environmental causes.  
+<ul>
+  <li>
+    <strong>Plotify</strong> — a personal media journal for what you watch and read. Pick up at the exact episode or page you left off, or import your lists from Letterboxd, MyAnimeList, and Goodreads.
+    · <a href="https://yourplotify.site">live</a>
+    · <a href="https://github.com/juanariviano/Plotify">github</a>
+  </li>
+  <li>
+    <strong>Tally</strong> — a shared expense tracker for trips, meals, and household bills. Record who paid, split costs evenly, by amount, or by receipt item, and see who owes whom.
+    · <a href="https://yourtally.vercel.app/">live</a>
+  </li>
+</ul>
 
-Outside of studies, I enjoy following new developments in science and technology.
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
+    <img alt="find me online" src="assets/socials-light.svg" width="232" height="42">
+  </picture>
+</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-ariviano-chandra/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-808080.svg?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://juanariviano.vercel.app)
+<p>
+  <a href="https://juanariviano.vercel.app">portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/juan-ariviano-chandra/">linkedin</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:juanariviano@gmail.com">email</a>
+</p>
 
+<br>
 
-
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/notebook-rule-dark.svg">
+  <img alt="" src="assets/notebook-rule-light.svg" width="100%">
+</picture>
