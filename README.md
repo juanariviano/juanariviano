@@ -1,13 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Hey, I'm Juan." src="assets/banner-light.svg" width="100%">
+  <img alt="Hey, I’m Juan. Computer science student who enjoys designing scalable backend systems, building reliable APIs, and writing clean, maintainable code. Hooked on building real things, not just passing exams — I like turning rough ideas into products people actually use. Nights and weekends: side projects, open source, and breaking things to see how they work." src="assets/banner-light.svg" width="100%">
 </picture>
-
-Computer science student who enjoys designing **scalable backend systems**, building **reliable APIs**, and writing **clean, maintainable code**.
-
-Hooked on building real things, not just passing exams — I like turning **rough ideas** into **products people actually use**.
-
-Nights and weekends: side projects, open source, and **breaking things to see how they work**.
 
 <h2>
   <picture>
