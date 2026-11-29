@@ -1,5 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36">
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .light-pulse { animation: warm-glow 3.6s ease-in-out infinite; }
+  .light-pulse:nth-child(2) { animation-delay: -1.2s; }
+  .light-pulse:nth-child(3) { animation-delay: -2.4s; }
+}
+@keyframes warm-glow {
+  0%, 100% { opacity: .43; }
+  50% { opacity: 1; }
+}
+</style>
 <path d="M2 7q236 13 448 13 234 0 448-13" fill="none" stroke="#555555" opacity=".45"/>
 <path d="M385 20v3m65-3v3m65-3v3" stroke="#555555" opacity=".65"/>
-<path d="M385 23c4 4 3 7 0 7s-4-3 0-7Zm65 0c4 4 3 7 0 7s-4-3 0-7Zm65 0c4 4 3 7 0 7s-4-3 0-7Z" fill="#80511F"/>
+<g>
+  <g class="light-pulse">
+    <circle cx="385" cy="27" r="6" fill="#DCA758" opacity=".24"/>
+    <path d="M385 23c4 4 3 7 0 7s-4-3 0-7Z" fill="#80511F"/>
+  </g>
+  <g class="light-pulse">
+    <circle cx="450" cy="27" r="6" fill="#DCA758" opacity=".24"/>
+    <path d="M450 23c4 4 3 7 0 7s-4-3 0-7Z" fill="#80511F"/>
+  </g>
+  <g class="light-pulse">
+    <circle cx="515" cy="27" r="6" fill="#DCA758" opacity=".24"/>
+    <path d="M515 23c4 4 3 7 0 7s-4-3 0-7Z" fill="#80511F"/>
+  </g>
+</g>
 </svg>
