@@ -9,7 +9,7 @@
 <h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-    <img alt="things i've built" src="assets/projects-light.svg" width="232" height="42">
+    <img alt="things i’ve built" src="assets/projects-light.svg">
   </picture>
 </h2>
 
@@ -28,7 +28,7 @@
 <h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/socials-dark.svg">
-    <img alt="find me online" src="assets/socials-light.svg" width="232" height="42">
+    <img alt="find me online" src="assets/socials-light.svg">
   </picture>
 </h2>
 
